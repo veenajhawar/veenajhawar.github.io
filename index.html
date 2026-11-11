@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veena Jhawar · QA Engineering Leader</title>
+<meta name="description" content="Veena Jhawar, UK-based QA engineering leader and Senior SDET with 12+ years in quality engineering: Playwright, Cypress, Selenium, CI/CD and AI-assisted testing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0d1729; --navy2:#13213b; --card:#16264a; --gold:#c9a24a; --gold2:#e0bd6a;
+    --text:#e9eef7; --muted:#9fb0cc; --line:rgba(201,162,74,.28);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,sans-serif;background:var(--navy);color:var(--text);line-height:1.6}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 28px}
+  .serif{font-family:"Playfair Display",Caladea,Georgia,serif}
+
+  /* Placeholder marker: remove the class once you've written your own text */
+  .edit{background:rgba(224,189,106,.14);outline:1px dashed var(--gold);border-radius:3px;padding:0 3px}
+
+  nav{position:sticky;top:0;z-index:10;background:rgba(13,23,41,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+  nav .logo{font-weight:700;letter-spacing:3px;color:var(--gold);font-size:15px}
+  nav ul{display:flex;gap:28px;list-style:none;font-size:14px;color:var(--muted)}
+  nav ul a:hover{color:var(--gold2)}
+
+  header{padding:96px 0 80px;background:radial-gradient(circle at 85% 0%,rgba(201,162,74,.12),transparent 50%)}
+  .kicker{color:var(--gold);letter-spacing:4px;font-size:14px;font-weight:600;text-transform:uppercase}
+  h1{font-size:clamp(48px,8vw,88px);line-height:1.02;margin:14px 0 22px}
+  .lead{font-size:20px;color:var(--muted);max-width:680px}
+  .facts{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 34px}
+  .fact{border:1px solid var(--line);padding:8px 16px;font-size:14px;border-radius:999px;color:var(--text)}
+  .fact b{color:var(--gold2);font-weight:600}
+  .btns{display:flex;flex-wrap:wrap;gap:14px}
+  .btn{padding:13px 24px;font-weight:600;font-size:15px;border:2px solid var(--gold);border-radius:4px;transition:.2s}
+  .btn.primary{background:var(--gold);color:var(--navy)}
+  .btn:hover{transform:translateY(-2px)}
+
+  section{padding:84px 0;border-top:1px solid var(--line)}
+  h2{font-size:40px;margin-bottom:10px}
+  .sub{color:var(--muted);margin-bottom:40px;max-width:640px}
+
+  .grid{display:grid;gap:20px}
+  .g3{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+  .g4{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:26px}
+  .card h3{font-size:19px;margin-bottom:10px}
+  .card p{color:var(--muted);font-size:15px}
+  .card .ico{font-size:13px;letter-spacing:3px;color:var(--gold);font-weight:700;margin-bottom:12px}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  .tag{font-size:12px;padding:4px 10px;border:1px solid var(--gold);color:var(--gold2);border-radius:3px}
+
+  .case .metric{font-family:"Playfair Display",Caladea,serif;font-size:26px;color:var(--gold2);margin:6px 0 8px}
+  .case a.more{display:inline-block;margin-top:16px;font-size:14px;color:var(--gold2);font-weight:600}
+
+  .ai{background:linear-gradient(135deg,var(--navy2),#1a2d55);border:1px solid var(--gold);border-radius:10px;padding:44px}
+  .ai ul{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px 36px;margin-top:24px}
+  .ai li{padding-left:22px;position:relative;color:var(--text)}
+  .ai li::before{content:"◆";position:absolute;left:0;color:var(--gold);font-size:12px;top:5px}
+
+  .timeline{border-left:2px solid var(--gold);margin-left:8px}
+  .job{position:relative;padding:0 0 38px 34px}
+  .job::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;background:var(--navy);border:2px solid var(--gold);border-radius:50%}
+  .job .when{font-size:13px;letter-spacing:2px;color:var(--gold);font-weight:600;text-transform:uppercase}
+  .job h3{font-size:21px;margin:4px 0}
+  .job .co{color:var(--muted);font-size:15px;margin-bottom:8px}
+  .job ul{color:var(--muted);font-size:15px;padding-left:18px}
+
+  .contact{text-align:center}
+  .contact h2{font-size:46px}
+  footer{padding:30px 0;text-align:center;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+
+  @media(max-width:720px){nav ul{display:none} header{padding:64px 0} .ai{padding:28px}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a href="#" class="logo">VEENA JHAWAR</a>
+  <ul>
+    <li><a href="#expertise">Expertise</a></li>
+    <li><a href="#impact">Impact</a></li>
+    <li><a href="#ai">AI in Testing</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</div></nav>
+
+<header><div class="wrap">
+  <div class="kicker">QA Engineering Leader · Senior SDET · AI in Testing</div>
+  <h1 class="serif">Veena Jhawar</h1>
+  <p class="lead">Senior SDET and QA automation lead. I build scalable automation frameworks, wire them into CI/CD, and drive shift-left and test-first practices so quality is part of every developer's workflow, now with AI-assisted engineering built in.</p>
+  <div class="facts">
+    <span class="fact"><b>12+ years</b> in software quality</span>
+    <span class="fact"><b>8 years</b> hands-on automation</span>
+    <span class="fact">Based in <b>Berkshire, UK</b></span>
+    <span class="fact"><b>ILR holder</b> · no sponsorship required</span>
+  </div>
+  <div class="btns">
+    <a class="btn primary" href="#contact">Get in touch</a>
+    <a class="btn" href="https://www.linkedin.com/in/veena-jhawar-498984115" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="https://github.com/veenajhawar" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="cv.pdf" target="_blank">Download CV</a>
+  </div>
+</div></header>
+
+<section id="expertise"><div class="wrap">
+  <h2 class="serif">Core expertise</h2>
+  <p class="sub">Across telecoms, gaming, enterprise ERP and pharmaceutical environments, in Java and TypeScript.</p>
+  <div class="grid g4">
+    <div class="card"><div class="ico">UI AUTOMATION</div><h3>Modern test frameworks</h3><p>Designing and scaling end-to-end frameworks with Page Object Model and BDD.</p>
+      <div class="tags"><span class="tag">Playwright</span><span class="tag">Cypress</span><span class="tag">Selenium</span><span class="tag">Cucumber</span><span class="tag">Applitools</span></div></div>
+    <div class="card"><div class="ico">API &amp; PERFORMANCE</div><h3>Below the UI</h3><p>Fast API checks replacing slow UI steps, plus load testing for stability.</p>
+      <div class="tags"><span class="tag">REST Assured</span><span class="tag">Postman</span><span class="tag">Bruno</span><span class="tag">Gatling</span><span class="tag">Locust</span></div></div>
+    <div class="card"><div class="ico">CI/CD</div><h3>Pipelines &amp; observability</h3><p>Automation integrated into every build, with failures investigated from real telemetry.</p>
+      <div class="tags"><span class="tag">Jenkins</span><span class="tag">TeamCity</span><span class="tag">Azure DevOps</span><span class="tag">Datadog</span></div></div>
+    <div class="card"><div class="ico">LEADERSHIP</div><h3>Strategy &amp; people</h3><p>Chapter lead setting engineering and test standards; hiring, onboarding and mentoring SDETs.</p>
+      <div class="tags"><span class="tag">Test-First</span><span class="tag">Shift-left</span><span class="tag">Agile</span><span class="tag">Mentoring</span></div></div>
+  </div>
+</div></section>
+
+<section id="impact"><div class="wrap">
+  <h2 class="serif">Impact</h2>
+  <p class="sub">A few results from recent roles.</p>
+  <div class="grid g3">
+    <div class="card"><div class="ico">PRESERVICA</div><div class="metric serif" style="font-size:40px;color:var(--gold2);line-height:1.1">70%</div><p>less manual testing effort, after leading 3 SDETs to deliver 340+ automated Selenium Java tests in 6 months.</p></div>
+    <div class="card"><div class="ico">PRESERVICA</div><div class="metric serif" style="font-size:40px;color:var(--gold2);line-height:1.1">4 weeks → 1</div><p>regression cycle, after building 10 integrated regression jobs in TeamCity.</p></div>
+    <div class="card"><div class="ico">VODAFONETHREE</div><div class="metric serif" style="font-size:40px;color:var(--gold2);line-height:1.1">Test-First</div><p>engineering strategy introduced: tests written up front, with developers accountable for completing and passing them as part of delivery.</p></div>
+  </div>
+
+  <h3 class="serif" style="font-size:28px;margin:56px 0 8px">Projects on GitHub</h3>
+  <p class="sub" style="margin-bottom:24px">Hands-on frameworks I've built and shared.</p>
+  <div class="grid g3">
+    <div class="card case"><div class="ico">PROJECT</div>
+      <div class="metric">Accessibility &amp; visual</div>
+      <h3>Playwright accessibility &amp; screenshot testing</h3>
+      <p>A Playwright + TypeScript framework that runs automated accessibility audits with Axe and captures screenshots for visual checks, with smoke and regression tags run through Cucumber.</p>
+      <div class="tags"><span class="tag">Playwright</span><span class="tag">TypeScript</span><span class="tag">Axe</span><span class="tag">Cucumber</span></div>
+      <a class="more" href="https://github.com/veenajhawar/playwright" target="_blank" rel="noopener">View on GitHub →</a></div>
+    <div class="card case"><div class="ico">PROJECT</div>
+      <div class="metric">E-commerce BDD</div>
+      <h3>SwagLabs end-to-end suite</h3>
+      <p>BDD-style end-to-end automation of an e-commerce storefront using Playwright and Cucumber in TypeScript, with tag-based smoke and regression runs and HTML reporting.</p>
+      <div class="tags"><span class="tag">Playwright</span><span class="tag">Cucumber / BDD</span><span class="tag">TypeScript</span></div>
+      <a class="more" href="https://github.com/veenajhawar/Ecommerce" target="_blank" rel="noopener">View on GitHub →</a></div>
+    <div class="card case"><div class="ico">MORE</div>
+      <div class="metric">More on GitHub</div>
+      <h3>Other automation work</h3>
+      <p>Further SDET and framework repositories, including Java and TypeScript automation.</p>
+      <div class="tags"><span class="tag">Java</span><span class="tag">TypeScript</span></div>
+      <a class="more" href="https://github.com/veenajhawar?tab=repositories" target="_blank" rel="noopener">Browse repositories →</a></div>
+  </div>
+</div></section>
+
+<section id="ai"><div class="wrap">
+  <div class="ai">
+    <div class="kicker">Focus area</div>
+    <h2 class="serif" style="margin-top:8px">AI in testing</h2>
+    <p class="sub" style="margin-bottom:0">I use AI as a practical multiplier for quality engineering, and help teams do the same.</p>
+    <ul>
+      <li>Leading AI adoption in the QA chapter at VodafoneThree</li>
+      <li>Using GitHub Copilot and Claude daily in automation work</li>
+      <li>AI-assisted test design to improve coverage and speed up authoring</li>
+      <li>Faster framework development and refactoring with AI pair-programming</li>
+      <li>Running presentations and knowledge-sharing sessions on practical AI use cases</li>
+      <li>Keeping AI output honest with review, standards and CI gates</li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <h2 class="serif">Experience</h2>
+  <p class="sub">12+ years across telecoms, gaming, enterprise ERP and pharmaceutical software.</p>
+  <div class="timeline">
+    <div class="job"><div class="when">Sep 2025 – Present</div>
+      <h3>Senior Test Automation Engineer / Chapter Lead</h3>
+      <div class="co">VodafoneThree</div>
+      <ul><li>Designed and introduced a Test-First engineering strategy, supporting the service's move to a fully digital, automated delivery model</li>
+      <li>Design and maintain Cypress end-to-end frameworks in CI/CD; improved suite performance and added mocking and service virtualisation</li>
+      <li>Chapter Lead: technical guidance, chapter meetings and engineering and test standards; leading AI adoption</li>
+      <li>Datadog for failure investigation and feature-flag release validation</li></ul></div>
+    <div class="job"><div class="when">Aug 2023 – Mar 2025</div>
+      <h3>Senior Automation Engineer / QA Lead</h3>
+      <div class="co">Preservica</div>
+      <ul><li>Led and mentored 3 SDETs to deliver 340+ automated tests in 6 months, cutting manual effort by 70%; helped hire and onboard test engineers</li>
+      <li>Built 10 integrated TeamCity regression jobs, cutting the regression cycle from 4 weeks to 1</li>
+      <li>Led the migration from Selenium to Playwright with TypeScript, and upgraded Selenium 3 to 4</li>
+      <li>Built a 50+ test UI and API sanity pack; introduced REST Assured API tests</li></ul></div>
+    <div class="job"><div class="when">May 2018 – Jul 2023</div>
+      <h3>Senior Automation Tester</h3>
+      <div class="co">Coupa Software</div>
+      <ul><li>Selenium WebDriver (Java) framework with Page Object Model, Cucumber/BDD, TestNG and JUnit</li>
+      <li>REST Assured API suites across microservices, with SQL and Postman backend checks</li>
+      <li>Jenkins CI integration and Gatling performance testing; defined test strategies with Scrum teams</li></ul></div>
+    <div class="job"><div class="when">May 2016 – Jan 2017</div>
+      <h3>Senior Test Analyst</h3>
+      <div class="co">Harman International</div>
+      <ul><li>Functional and non-functional regression; defect investigation, risk escalation and escape analysis</li></ul></div>
+    <div class="job"><div class="when">Dec 2014 – Sep 2015</div>
+      <h3>Test Analyst</h3>
+      <div class="co">Aon Hewitt</div>
+      <ul><li>Test planning, manual and automated UI testing, stand-ups and defect tracking</li></ul></div>
+    <div class="job" style="padding-bottom:0"><div class="when">Aug 2010 – Dec 2014</div>
+      <h3>Business Analyst &amp; QA Tester</h3>
+      <div class="co">Computer Sciences Corporation (CSC)</div>
+      <ul><li>Smoke, integration, system, regression, cross-browser and UAT testing under Waterfall and Agile</li></ul></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2 class="serif">Education &amp; certifications</h2>
+  <p class="sub" style="margin-bottom:24px">Formal grounding behind the practical work.</p>
+  <div class="tags">
+    <span class="tag">ISTQB Certified Tester – Foundation Level (ISEB)</span>
+    <span class="tag">ISTQB Agile Tester Extension</span>
+    <span class="tag">Bachelor's in Electronics &amp; Communication Engineering</span>
+  </div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <div class="kicker">Open to QA leadership roles in the UK</div>
+  <h2 class="serif" style="margin:12px 0 16px">Let's talk quality.</h2>
+  <p class="sub" style="margin:0 auto 30px">Hiring a QA lead, or want to compare notes on automation and AI in testing? I'd love to hear from you.</p>
+  <div class="btns" style="justify-content:center">
+    <a class="btn primary" href="mailto:veenajhawar@gmail.com">Email me</a>
+    <a class="btn" href="https://www.linkedin.com/in/veena-jhawar-498984115" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="https://github.com/veenajhawar" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</div></section>
+
+<footer>© 2026 Veena Jhawar · QA Engineering Leader · Berkshire, United Kingdom</footer>
+</body>
+</html>
